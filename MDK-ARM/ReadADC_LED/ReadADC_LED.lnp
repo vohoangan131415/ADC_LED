@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"readadc_led\startup_stm32f103xb.o"
+"readadc_led\main.o"
+"readadc_led\stm32f1xx_it.o"
+"readadc_led\stm32f1xx_hal_msp.o"
+"readadc_led\stm32f1xx_hal_gpio_ex.o"
+"readadc_led\stm32f1xx_hal_adc.o"
+"readadc_led\stm32f1xx_hal_adc_ex.o"
+"readadc_led\stm32f1xx_hal.o"
+"readadc_led\stm32f1xx_hal_rcc.o"
+"readadc_led\stm32f1xx_hal_rcc_ex.o"
+"readadc_led\stm32f1xx_hal_gpio.o"
+"readadc_led\stm32f1xx_hal_dma.o"
+"readadc_led\stm32f1xx_hal_cortex.o"
+"readadc_led\stm32f1xx_hal_pwr.o"
+"readadc_led\stm32f1xx_hal_flash.o"
+"readadc_led\stm32f1xx_hal_flash_ex.o"
+"readadc_led\stm32f1xx_hal_exti.o"
+"readadc_led\stm32f1xx_hal_tim.o"
+"readadc_led\stm32f1xx_hal_tim_ex.o"
+"readadc_led\stm32f1xx_hal_uart.o"
+"readadc_led\system_stm32f1xx.o"
+--strict --scatter "ReadADC_LED\ReadADC_LED.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ReadADC_LED.map" -o ReadADC_LED\ReadADC_LED.axf
